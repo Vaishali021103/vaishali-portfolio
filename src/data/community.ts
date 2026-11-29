@@ -32,7 +32,7 @@ export const communityData: CommunityItem[] = [
     id: 'moonpreneur-teaching',
     title: 'React & Frontend Instruction',
     roleOrContext: 'Instructor & Mentor',
-    organization: 'Moonpreneur / Codexa',
+    organization: 'Moonpreneur',
     category: 'Teaching',
     description:
       'Conducted hands-on sessions guiding aspiring developers through React fundamentals, component thinking, hooks lifecycle, and building accessible web layouts.',
@@ -63,7 +63,7 @@ export const communityData: CommunityItem[] = [
     id: 'geeksforgeeks-contributions',
     title: 'Technical Authoring & Editorial Contributions',
     roleOrContext: 'Technical Contributor',
-    organization: 'GeeksforGeeks',
+    organization: 'GeeksforGeeks | Medium | Hashnode',
     category: 'Community Leadership',
     description:
       'Authored and contributed technical articles and solutions explaining fundamental computer science concepts, data structures, and algorithmic problems.',

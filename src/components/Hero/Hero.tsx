@@ -55,26 +55,10 @@ export const Hero: React.FC = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="space-y-2 mb-6"
             >
-              <div className="flex items-center gap-2 font-mono text-xs sm:text-sm text-[#94a3b8] uppercase tracking-wider">
-                <Terminal className="w-3.5 h-3.5 text-[#ccff00]" />
-                <span>{profileData.title}</span>
-                <span>·</span>
-                <span className="text-[#cbd5e1]">{profileData.company}</span>
-              </div>
               <h1 className="text-4xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight text-white font-sans leading-[1.08]">
                 {profileData.name}
               </h1>
             </motion.div>
-
-            {/* Compelling Headline */}
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-2xl sm:text-3xl lg:text-4xl font-medium text-[#f1f5f9] tracking-tight mb-6 max-w-2xl leading-tight"
-            >
-              "{profileData.headline}"
-            </motion.p>
 
             {/* Supporting Text */}
             <motion.p
@@ -152,7 +136,7 @@ export const Hero: React.FC = () => {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              className="relative w-full max-w-md"
+              className="relative w-full max-w-[428px]"
             >
               {/* Outer Decorative Tech Card Frame */}
               <div className="relative rounded-2xl bg-gradient-to-b from-[#181d29] via-[#121620] to-[#0d1017] p-2 border border-[#273245] shadow-2xl shadow-black/60">
@@ -163,16 +147,15 @@ export const Hero: React.FC = () => {
                     <span className="w-2.5 h-2.5 rounded-full bg-[#f59e0b]/80" />
                     <span className="w-2.5 h-2.5 rounded-full bg-[#10b981]/80" />
                   </div>
-                  <span className="text-[11px] text-[#64748b]">profile.config.ts</span>
                   <span className="text-[#ccff00] font-semibold text-[11px]">ACTIVE</span>
                 </div>
 
                 {/* Main Media/Portrait Frame */}
-                <div className="relative overflow-hidden rounded-xl bg-[#0b0e14] border border-[#1e2533] aspect-[4/4.8] flex flex-col justify-end">
+                <div className="relative overflow-hidden rounded-xl bg-[#0b0e14] border border-[#1e2533] h-[360px] flex flex-col items-center justify-start pt-10">
                   <img
                     src={profileData.photoUrl}
                     alt="Vaishali Sirimalla - Software Engineer"
-                    className="w-full h-full object-cover select-none"
+                    className="w-56 h-56 rounded-full border-4 border-[#273245] object-cover object-top select-none"
                     loading="eager"
                   />
 
@@ -185,7 +168,7 @@ export const Hero: React.FC = () => {
                       </span>
                     </div>
                     <p className="text-[11px] text-[#94a3b8] mt-1 font-mono">
-                      B.Tech IT · Somaiya '25 · SDE at Zeus Learning
+                      B.Tech IT · Somaiya '25 · SDE at Zeus Learning . Open Source @Oppia . Content Creation 
                     </p>
                   </div>
                 </div>

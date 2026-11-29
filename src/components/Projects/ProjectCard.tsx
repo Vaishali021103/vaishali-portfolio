@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink, Layers, CheckCircle2 } from 'lucide-react';
+import { ExternalLink, Layers } from 'lucide-react';
 import { Badge } from '../UI/Badge';
 import { GithubIcon } from '../UI/Icons';
 import { ProjectItem } from '../../types';
@@ -38,38 +38,6 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
           {project.shortDescription}
         </p>
 
-        {/* Problem & Contribution Highlights */}
-        <div className="mt-6 space-y-3 pt-4 border-t border-[#1b2230] text-xs sm:text-sm">
-          <div>
-            <span className="font-mono text-[#cbd5e1] font-semibold block mb-1">
-              Problem Solved:
-            </span>
-            <p className="text-[#94a3b8] leading-relaxed">
-              {project.problemSolved}
-            </p>
-          </div>
-          <div>
-            <span className="font-mono text-[#ccff00] font-semibold block mb-1">
-              Engineering Contribution:
-            </span>
-            <p className="text-[#94a3b8] leading-relaxed">
-              {project.contribution}
-            </p>
-          </div>
-        </div>
-
-        {/* Key Features List */}
-        <div className="mt-5 space-y-1.5">
-          <span className="font-mono text-xs text-[#64748b] uppercase tracking-wider block mb-2">
-            Key Architectural Elements:
-          </span>
-          {project.keyFeatures.slice(0, 3).map((feature, fIdx) => (
-            <div key={fIdx} className="flex items-start gap-2 text-xs text-[#cbd5e1]">
-              <CheckCircle2 className="w-3.5 h-3.5 text-[#ccff00] shrink-0 mt-0.5" />
-              <span>{feature}</span>
-            </div>
-          ))}
-        </div>
       </div>
 
       <div className="mt-8 pt-6 border-t border-[#1b2230]">

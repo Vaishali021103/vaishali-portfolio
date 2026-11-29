@@ -68,11 +68,11 @@ export const Community: React.FC = () => {
                     </div>
                   </div>
 
-                  <p className="mt-4 text-xs sm:text-sm text-[#cbd5e1] leading-relaxed">
+                  {/* <p className="mt-4 text-xs sm:text-sm text-[#cbd5e1] leading-relaxed">
                     {item.description}
-                  </p>
+                  </p> */}
 
-                  {item.details && (
+                  {/* {item.details && (
                     <ul className="mt-4 space-y-1.5 pt-3 border-t border-[#1a212e]">
                       {item.details.map((detail, dIdx) => (
                         <li key={dIdx} className="text-xs text-[#94a3b8] flex items-start gap-2">
@@ -81,7 +81,7 @@ export const Community: React.FC = () => {
                         </li>
                       ))}
                     </ul>
-                  )}
+                  )} */}
                 </div>
 
                 <div className="mt-6 pt-3 border-t border-[#1a212e] flex items-center justify-between text-[11px] font-mono text-[#64748b]">

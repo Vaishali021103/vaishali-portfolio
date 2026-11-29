@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Globe, GitPullRequest, Accessibility, Sparkles, CheckCircle2, ArrowUpRight } from 'lucide-react';
+import { Globe, Sparkles, ArrowUpRight } from 'lucide-react';
 import { Container } from '../UI/Container';
 import { SectionHeading } from '../UI/SectionHeading';
 import { Badge } from '../UI/Badge';
@@ -81,37 +81,6 @@ export const OpenSource: React.FC = () => {
               </div>
             </div>
 
-            {/* Featured Contribution Box */}
-            <div className="mt-8 p-5 sm:p-6 rounded-xl bg-[#0b0e14] border border-[#1e2535]">
-              <div className="flex items-center gap-2 mb-3">
-                <Accessibility className="w-5 h-5 text-[#ccff00]" />
-                <h4 className="text-sm sm:text-base font-bold text-white font-sans">
-                  {openSourceData.featuredFix.title}
-                </h4>
-              </div>
-
-              <p className="text-xs sm:text-sm text-[#94a3b8] leading-relaxed mb-4">
-                {openSourceData.featuredFix.description}
-              </p>
-
-              <div className="p-3.5 rounded-lg bg-[#111621] border border-[#1b2230] text-xs font-mono text-[#cbd5e1] space-y-1.5">
-                <div className="text-[#ccff00] font-semibold">
-                  Technical Implementation & Audit:
-                </div>
-                <p className="text-[#94a3b8] leading-relaxed">
-                  {openSourceData.featuredFix.technicalDetails}
-                </p>
-              </div>
-
-              <div className="mt-3 flex items-start gap-2 text-xs text-[#cbd5e1]">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#ccff00] shrink-0 mt-0.5" />
-                <span>
-                  <strong className="text-white">Impact: </strong>
-                  {openSourceData.featuredFix.impact}
-                </span>
-              </div>
-            </div>
-
             {/* Aspirations Notice */}
             {openSourceData.aspirations && (
               <div className="mt-6 p-4 rounded-xl bg-[#141a26]/60 border border-[#212b3e] flex items-center gap-3">
@@ -132,31 +101,6 @@ export const OpenSource: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="lg:col-span-4 space-y-6"
           >
-            {/* Why Open Source Card */}
-            <div className="p-6 rounded-2xl bg-[#111621] border border-[#202737] space-y-4">
-              <h4 className="text-base font-bold text-white font-sans flex items-center gap-2">
-                <GitPullRequest className="w-4 h-4 text-[#ccff00]" />
-                Why Open Source Matters to Me
-              </h4>
-              <p className="text-xs sm:text-sm text-[#94a3b8] leading-relaxed">
-                Contributing to public codebases allows me to work with global engineering standards, understand large distributed software architectures, and advocate for accessibility that directly benefits real users around the world.
-              </p>
-              <div className="pt-3 border-t border-[#1c2331] text-xs font-mono text-[#cbd5e1] space-y-2">
-                <div className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ccff00]" />
-                  <span>Public Pull Request Audits</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ccff00]" />
-                  <span>Community Discussion & Mentorship</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ccff00]" />
-                  <span>Cross-Browser Screen-Reader Testing</span>
-                </div>
-              </div>
-            </div>
-
             {/* Direct GitHub Profile Card */}
             <div className="p-6 rounded-2xl bg-gradient-to-b from-[#141924] to-[#0f131a] border border-[#232c3e] text-center space-y-4">
               <GithubIcon className="w-8 h-8 text-[#ccff00] mx-auto" />

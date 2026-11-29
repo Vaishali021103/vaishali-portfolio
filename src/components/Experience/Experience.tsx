@@ -77,13 +77,13 @@ export const Experience: React.FC = () => {
               <div className="mt-8">
                 <h4 className="text-xs uppercase tracking-wider font-mono text-[#94a3b8] font-semibold mb-4 flex items-center gap-2">
                   <Layers className="w-4 h-4 text-[#ccff00]" />
-                  Core Engineering Contributions & Technical Ownership
+                  Key Engineering Contributions
                 </h4>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="space-y-3">
                   {job.engineeringContributions.map((contribution, index) => (
                     <div
                       key={index}
-                      className="p-4 rounded-xl bg-[#0e1219] border border-[#1b2230] hover:border-[#2a354b] transition-colors flex items-start gap-3"
+                      className="flex items-start gap-3"
                     >
                       <CheckCircle className="w-4 h-4 text-[#ccff00] shrink-0 mt-1" />
                       <p className="text-sm text-[#94a3b8] leading-relaxed">
@@ -91,32 +91,6 @@ export const Experience: React.FC = () => {
                       </p>
                     </div>
                   ))}
-                </div>
-              </div>
-
-              {/* Focus Spotlight: Accessibility & Automation */}
-              <div className="mt-8 pt-6 border-t border-[#1c2331] grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="p-4 rounded-lg bg-[#141924]/60 border border-[#202837] flex items-center gap-3">
-                  <ShieldCheck className="w-5 h-5 text-[#ccff00]" />
-                  <div>
-                    <span className="text-xs font-mono uppercase text-[#cbd5e1] block font-semibold">
-                      Accessibility Engineering
-                    </span>
-                    <span className="text-xs text-[#94a3b8]">
-                      WCAG 2.1 compliance, focus rings, keyboard traps prevention, and screen-reader testing
-                    </span>
-                  </div>
-                </div>
-                <div className="p-4 rounded-lg bg-[#141924]/60 border border-[#202837] flex items-center gap-3">
-                  <Briefcase className="w-5 h-5 text-[#ccff00]" />
-                  <div>
-                    <span className="text-xs font-mono uppercase text-[#cbd5e1] block font-semibold">
-                      Automated E2E Testing
-                    </span>
-                    <span className="text-xs text-[#94a3b8]">
-                      Playwright test suites verifying complex user flows and drag-and-drop question mechanics
-                    </span>
-                  </div>
                 </div>
               </div>
             </motion.div>

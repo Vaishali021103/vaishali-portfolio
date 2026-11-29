@@ -9,26 +9,22 @@ const pillars = [
   {
     icon: Code2,
     title: 'Frontend Engineering & React Ecosystem',
-    description:
-      'Translating intricate requirements into modular, maintainable React components with strict TypeScript types, predictable state patterns, and responsive layouts.',
+    description: 'Building maintainable, responsive React interfaces with TypeScript.',
   },
   {
     icon: Eye,
     title: 'Accessibility & Universal UX',
-    description:
-      'Treating accessibility as a first-class engineering discipline—ensuring proper ARIA semantics, seamless keyboard navigation, tab-order hygiene, and screen-reader fidelity.',
+    description: 'Creating inclusive experiences with semantic markup and keyboard-friendly navigation.',
   },
   {
     icon: ShieldCheck,
     title: 'Testing & System Reliability',
-    description:
-      'Safeguarding user experiences against regressions by writing automated end-to-end tests with Playwright and rigorously verifying interactive edge cases.',
+    description: 'Using Playwright to catch regressions and verify key user flows.',
   },
   {
     icon: HeartHandshake,
     title: 'Open Source & Community Growth',
-    description:
-      'Actively giving back through open-source contributions to Oppia, technical community leadership with Codexa, and delivering technical talks for developer meetups.',
+    description: 'Contributing to Oppia, supporting Codexa, and sharing knowledge at meetups.',
   },
 ];
 
@@ -39,7 +35,7 @@ export const About: React.FC = () => {
         <SectionHeading
           eyebrow="Engineering Philosophy"
           title="About Vaishali"
-          description="A Software Engineer focused on crafting accessible, performant, and resilient user interfaces."
+          description="Building accessible, reliable interfaces with React and TypeScript."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">

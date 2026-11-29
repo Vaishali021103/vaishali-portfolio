@@ -124,6 +124,7 @@ export const projectsData: ProjectItem[] = [
     isFeatured: false,
     badge: 'Educational Frontend',
   },
+  /*
   {
     id: 'passop',
     title: 'PassOP — Secure Password Manager',
@@ -143,4 +144,5 @@ export const projectsData: ProjectItem[] = [
     isFeatured: false,
     badge: 'Web Utility',
   },
+  */
 ];

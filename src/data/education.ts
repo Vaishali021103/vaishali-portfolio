@@ -11,7 +11,6 @@ export const educationData: EducationItem[] = [
     highlights: [
       'Graduated with an outstanding academic record (9.5 CGPA).',
       'Solid foundations in Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Computer Networks, and Web Engineering.',
-      'Active leadership in technical societies and collegiate developer communities.',
     ],
   },
 ];

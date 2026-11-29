@@ -49,12 +49,6 @@ export interface OpenSourceContribution {
   organizationSummary: string;
   role: string;
   areasOfFocus: string[];
-  featuredFix: {
-    title: string;
-    description: string;
-    technicalDetails: string;
-    impact: string;
-  };
   aspirations?: string;
   githubUrl: string;
 }

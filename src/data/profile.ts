@@ -7,7 +7,7 @@ export const profileData: Profile = {
   company: 'Zeus Learning',
   companyLocation: 'Mumbai, India',
   location: 'India',
-  availability: 'Open to international remote opportunities',
+  availability: 'Software Engineer | Open Source Contributor | Content Creator',
   isAvailableForRemote: true,
   headline: 'Building thoughtful digital experiences through code.',
   subheadline:
@@ -15,12 +15,12 @@ export const profileData: Profile = {
   shortBio:
     'Software Engineer based in India specializing in React.js, TypeScript, and accessible UI engineering. Currently building interactive learning experiences at Zeus Learning and contributing to open-source software.',
   fullBio: [
-    'I am a Software Engineer with a deep interest in crafting thoughtful, accessible, and resilient digital products. Having graduated with a B.Tech in Information Technology (CGPA 9.5) from K. J. Somaiya Institute of Technology, my foundation combines computer science fundamentals with hands-on UI engineering.',
-    'At Zeus Learning in Mumbai, I develop frontend features for educational web applications using React.js and TypeScript. My daily work revolves around engineering interactive question interfaces—such as drag-and-drop systems—while rigorously tackling keyboard accessibility, tab focus orders, and automated end-to-end testing with Playwright.',
-    'Beyond day-to-day product development, I am deeply invested in open-source software, particularly making web applications accessible for screen-reader and assistive technology users. I believe exceptional software should be barrier-free, performant, and intuitive for everyone.',
+    'I am a Software Engineer and K. J. Somaiya IT graduate (CGPA 9.5), passionate about building accessible, resilient digital products.',
+    'At Zeus Learning, I build educational features with React and TypeScript, focusing on usability, keyboard access, and Playwright testing.',
+    'I contribute to open source and champion accessible experiences that work for everyone.',
   ],
   // Replaceable photo reference: Drop any image into public/ and update this path
-  photoUrl: '/avatar.svg',
+  photoUrl: '/20250508_160632.jpg',
   resumeUrl: '/Vaishali_Sirimalla_SDE.pdf',
   email: 'vaishalisirimalla011@gmail.com',
   phone: '+91 9284404820',
