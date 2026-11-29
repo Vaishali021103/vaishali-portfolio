@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, FileDown, Mail, MapPin, Briefcase, Sparkles, Terminal } from 'lucide-react';
+import { ArrowDown, FileDown, Mail, MapPin, Briefcase, Sparkles } from 'lucide-react';
 import { Container } from '../UI/Container';
 import { Button } from '../UI/Button';
 import { Badge } from '../UI/Badge';

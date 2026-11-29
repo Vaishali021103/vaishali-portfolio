@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Briefcase, Calendar, MapPin, CheckCircle, Layers, ShieldCheck } from 'lucide-react';
+import { Briefcase, Calendar, MapPin, CheckCircle, Layers } from 'lucide-react';
 import { Container } from '../UI/Container';
 import { SectionHeading } from '../UI/SectionHeading';
 import { Badge } from '../UI/Badge';

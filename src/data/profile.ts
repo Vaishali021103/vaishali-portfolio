@@ -1,7 +1,7 @@
 import { Profile } from '../types';
 
 export const profileData: Profile = {
-  name: 'Vaishali Sirimalla',
+  name: 'Vaishali Veeraswami Sirimalla',
   title: 'Software Engineer',
   currentRole: 'Software Engineer',
   company: 'Zeus Learning',
